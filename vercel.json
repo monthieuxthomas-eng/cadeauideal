@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": "https://VOTRE_BACKEND_URL/api/$1"
-    }
-  ]
-}
